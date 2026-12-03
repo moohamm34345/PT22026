@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Layla Hartmann - CV</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: #eef1f5;
+      color: #2b2f36;
+      line-height: 1.6;
+    }
+    .cv {
+      max-width: 860px;
+      margin: 32px auto;
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 4px 18px rgba(0, 0, 0, .1);
+      overflow: hidden;
+    }
+    header {
+      background: #1f3a5f;
+      color: #fff;
+      padding: 32px 40px;
+    }
+    header h1 { margin: 0; font-size: 2rem; }
+    header h2 { margin: 4px 0 0; font-weight: 400; font-size: 1.1rem; color: #b9d0ee; }
+    main { padding: 8px 40px 32px; }
+    section { margin-top: 28px; }
+    h3 {
+      margin: 0 0 12px;
+      padding-bottom: 6px;
+      border-bottom: 2px solid #1f3a5f;
+      color: #1f3a5f;
+      text-transform: uppercase;
+      letter-spacing: .05em;
+      font-size: 1rem;
+    }
+    .item { margin-bottom: 16px; }
+    .item h4 { margin: 0; font-size: 1.05rem; }
+    .meta { color: #6b7280; font-size: .9rem; }
+    ul { margin: 6px 0 0; padding-left: 20px; }
+    .skills { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+    .skills li { background: #e4ecf7; color: #1f3a5f; padding: 4px 12px; border-radius: 14px; font-size: .9rem; }
+    .skill-group { margin-bottom: 10px; }
+    .skill-group strong { display: block; }
+    footer { text-align: center; color: #6b7280; font-size: .8rem; padding: 0 0 20px; }
+    @media (max-width: 600px) {
+      header, main { padding-left: 20px; padding-right: 20px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="cv">
+    <header>
+      <h1>Layla Hartmann</h1>
+      <h2>Junior Full-Stack Developer</h2>
+    </header>
+
+    <main>
+      <section id="profile">
+        <h3>Profile</h3>
+        <p>
+          Motivated and detail-oriented software developer with a passion for building clean,
+          user-friendly web applications. Experienced in both front-end and back-end development,
+          with a growing interest in data science and machine learning. Enjoys teamwork,
+          learning new technologies, and turning ideas into working products.
+        </p>
+      </section>
+
+      <section id="education">
+        <h3>Education</h3>
+        <div class="item">
+          <h4>B.Sc. in Computer Science</h4>
+          <div class="meta">Northbridge University of Technology &middot; 2019 &ndash; 2023</div>
+          <p>Graduated with honors. Final-year thesis on recommendation systems.</p>
+        </div>
+        <div class="item">
+          <h4>Professional Training in Software Engineering</h4>
+          <div class="meta">Lakeview Institute of Digital Studies &middot; 2026</div>
+          <p>Intermediate program covering Git, web development, and applied machine learning.</p>
+        </div>
+      </section>
+
+      <section id="skills">
+        <h3>Technical Skills</h3>
+        <div class="skill-group">
+          <strong>Programming Languages</strong>
+          <ul class="skills">
+            <li>Python</li><li>JavaScript</li><li>Java</li><li>SQL</li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <strong>Frameworks &amp; Libraries</strong>
+          <ul class="skills">
+            <li>Streamlit</li><li>Flask</li><li>React</li><li>scikit-learn</li><li>Pandas</li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <strong>Tools</strong>
+          <ul class="skills">
+            <li>Git &amp; GitHub</li><li>VS Code</li><li>Docker</li><li>Jupyter</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="experience">
+        <h3>Work Experience</h3>
+        <div class="item">
+          <h4>Junior Web Developer &mdash; BrightPixel Studio</h4>
+          <div class="meta">Jun 2023 &ndash; Present</div>
+          <ul>
+            <li>Built and maintained responsive websites for small business clients.</li>
+            <li>Developed REST APIs with Flask and connected them to SQL databases.</li>
+            <li>Reviewed teammates' pull requests and improved code quality.</li>
+          </ul>
+        </div>
+        <div class="item">
+          <h4>Software Intern &mdash; Orion Data Labs</h4>
+          <div class="meta">Jul 2022 &ndash; Sep 2022</div>
+          <ul>
+            <li>Cleaned and visualized datasets using Pandas and Matplotlib.</li>
+            <li>Wrote unit tests that increased test coverage by 20%.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="projects">
+        <h3>Projects</h3>
+        <div class="item">
+          <h4>Weather Prediction App</h4>
+          <p>A Streamlit web app that predicts the weather using a trained machine-learning model.</p>
+          <ul>
+            <li>Technologies: Python, scikit-learn, Streamlit</li>
+          </ul>
+        </div>
+        <div class="item">
+          <h4>TaskNest</h4>
+          <p>A to-do list manager with user accounts, reminders, and drag-and-drop boards.</p>
+          <ul>
+            <li>Technologies: JavaScript, React, Flask</li>
+          </ul>
+        </div>
+        <div class="item">
+          <h4>BookShelf Tracker</h4>
+          <p>A reading-list website where users rate books and share recommendations.</p>
+          <ul>
+            <li>Technologies: HTML, CSS, JavaScript</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="contact">
+        <h3>Contact</h3>
+        <ul>
+          <li><strong>Email:</strong> layla.hartmann@example.com</li>
+          <li><strong>Phone:</strong> +000 000 0000 (fictional)</li>
+          <li><strong>Location:</strong> Imaginaria City, Exampleland</li>
+          <li><strong>Portfolio:</strong> www.example.com/layla</li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>This CV is entirely fictional and was created for a course assignment.</footer>
+  </div>
+</body>
+</html>
